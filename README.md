@@ -3,7 +3,7 @@
 # Nikola Vujić
 
 Frontend-leaning full-stack engineer from Serbia. Years of Angular and TypeScript in enterprise SaaS
-(sole frontend developer at SquidFlow), plus Flutter for mobile and connected hardware. Now building
+(main frontend developer at SquidFlow), plus Flutter for mobile and connected hardware. Now building
 and deploying the whole stack and moving into AI-powered features.
 
 [Portfolio](https://portfolio.nv-platform.com/portfolio/) · [LinkedIn](https://www.linkedin.com/in/nikola-vujić-aa9687152)
@@ -13,6 +13,7 @@ and deploying the whole stack and moving into AI-powered features.
 - **[portfolio](https://github.com/nikvujic/portfolio)** - my portfolio site: React 19, TypeScript, Tailwind, Framer Motion, AWS Amplify, GitHub Actions. [Live](https://portfolio.nv-platform.com/portfolio/)
 - **Simple Kanban** - [frontend](https://github.com/nikvujic/simple-kanban) (React, Redux Toolkit) + [API](https://github.com/nikvujic/simple-kanban-server) (Express, Prisma, PostgreSQL, JWT, Docker). [Live](https://simple-kanban.nv-platform.com)
 - **[The App](https://github.com/nikvujic/mob-util-app)** - offline-first, private Android app in Flutter + Riverpod: encrypted backups, layered architecture, 2,300+ tests
+- **[System Design Interactive](https://github.com/nikvujic/system-design-interactive)** - browser app for learning system design: build an architecture, run simulated traffic, see latency, errors and cost (TypeScript, React, React Flow; built with Claude Code)
 
 **Next up:** Simple Kanban on my own server with Caddy and CI/CD, then AI features on top of it (MCP, RAG).
 
